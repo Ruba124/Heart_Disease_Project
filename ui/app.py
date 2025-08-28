@@ -7,7 +7,7 @@ from PIL import Image
 # -------------------------------
 # 1️⃣ Load model safely
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_PATH = os.path.join(BASE_DIR, "..", "models", "Finall_model.pkl")
+MODEL_PATH = os.path.join(BASE_DIR, "..", "models", "Final_model.pkl")
 MODEL_PATH = os.path.normpath(MODEL_PATH)
 
 try:
